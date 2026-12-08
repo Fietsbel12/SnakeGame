@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Snake (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Snake (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
